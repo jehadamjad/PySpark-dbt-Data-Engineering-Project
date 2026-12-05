@@ -165,6 +165,6 @@ dbt snapshot
 
 **Jehad Amjad**
 
-Computer Science Student | Aspiring Data Engineer
+Computer Science Student | Data Engineer
 
 [GitHub](https://github.com/jehadamjad)
